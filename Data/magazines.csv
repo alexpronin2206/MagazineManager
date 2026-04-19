@@ -1,0 +1,13 @@
+magazine_id;publisher_id;magazine_name;circulation_k
+1;1;Наука и жизнь;120
+2;1;Вокруг света;95
+3;2;Мир фантастики;80
+4;2;Кот Шрёдингера;45
+5;2;Техника молодёжи;60
+6;3;Иностранная литература;30
+7;3;Новый мир;25
+8;4;Harvard Business Review Russia;15
+9;4;Forbes Russia;20
+10;1;Юный техник;70
+11;2;MAXIM Russia;110
+12;4;National Geographic Russia;40
